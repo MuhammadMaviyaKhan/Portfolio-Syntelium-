@@ -1,0 +1,257 @@
+/**
+ * Editable Featured Projects Data
+ * Exactly six projects are displayed in the portfolio and in presentation mode:
+ *   01 Mega Fun Factory and 02 FreshFind — screenshots supplied by Syntelium Technologies.
+ *   03–06 — names, descriptions, features, screenshots and live links taken from the official
+ *   website (https://synteliumtechnologies.com/projects) and its source code.
+ * All screenshots are stored locally in /public/assets/projects/ for offline exhibition mode.
+ * Never invent unverified client metrics, technologies or fake screenshots.
+ */
+
+export const projectCategories = [
+  { id: 'all', en: 'All Projects' },
+  { id: 'websites', en: 'Websites' },
+  { id: 'web-apps', en: 'Web Applications' },
+  { id: 'software', en: 'Software Solutions' },
+  { id: 'ecommerce', en: 'E-Commerce' },
+  { id: 'ai', en: 'Artificial Intelligence' },
+  { id: 'pos', en: 'POS Systems' },
+];
+
+export const projectsData = [
+  {
+    id: '01',
+    slug: 'mega-fun-factory',
+    title: { en: 'Mega Fun Factory' },
+    categoryLabel: { en: 'RFID POS Software' },
+    filterCategories: ['pos', 'software', 'web-apps'],
+    status: { code: 'under-development', en: 'Under Development' },
+    ongoingNote: {
+      en: 'Ongoing development project. Capabilities below clearly separate implemented modules from planned roadmap features. No unauthorized client operational data is published.',
+    },
+    shortDescription: {
+      en: 'An RFID card-based point-of-sale and entertainment venue management platform designed for cashless gaming zones, real-time wallet control, offline resilience, and duplicate-tap protection.',
+    },
+    overview: {
+      en: 'Mega Fun Factory is an ongoing RFID-powered POS and arcade management solution engineered to modernize family entertainment centers. It centralizes cashless RFID card issuing, machine-level pricing, wallet balances, and operational oversight into a fast, resilient dashboard.',
+    },
+    businessProblem: {
+      en: 'Entertainment venues relying on manual tokens or fragmented cash registers face queue bottlenecks, inconsistent machine pricing, revenue leakage, and service interruptions during unstable venue internet connections.',
+    },
+    proposedSolution: {
+      en: 'Syntelium Technologies is engineering an integrated RFID POS architecture that links customer RFID wallets directly with gaming machines, protects transactions against duplicate taps, and continues core operations offline with synchronization readiness.',
+    },
+    objectives: {
+      en: [
+        'Eliminate cash and physical token friction using reusable RFID cards',
+        'Ensure uninterrupted floor operations even when venue connectivity drops',
+        'Prevent accidental double-charging on rapid RFID card taps',
+        'Provide structured management visibility across games, wallets, and revenue',
+      ],
+    },
+    implementedFeatures: {
+      en: [
+        'RFID card-based payment system',
+        'Customer wallet management',
+        'Gaming machine integration',
+        'Individual game pricing',
+        'Real-time transaction management',
+        'Admin dashboard',
+        'Offline operation',
+        'Duplicate transaction prevention',
+      ],
+    },
+    plannedFeatures: {
+      en: [
+        'Revenue and sales reporting',
+        'Promotional bonus management',
+        'Loyalty points and reward system',
+      ],
+    },
+    features: {
+      en: [
+        'RFID card-based payment system',
+        'Customer wallet management',
+        'Gaming machine integration',
+        'Individual game pricing',
+        'Real-time transaction management',
+        'Admin dashboard',
+        'Revenue and sales reporting',
+        'Promotional bonus management',
+        'Loyalty points and reward system',
+        'Offline operation',
+        'Duplicate transaction prevention',
+      ],
+    },
+    techStack: ['React.js', 'Node.js', 'Express.js', 'MySQL', 'Tailwind CSS', 'REST APIs'],
+    demoUrl: 'https://posdashboarddemo1.netlify.app',
+    screenshots: [
+      {
+        src: '/assets/projects/mega-fun-factory.png',
+        caption: { en: 'Mega Fun Factory — Operations Overview Dashboard' },
+      },
+    ],
+  },
+  {
+    id: '02',
+    slug: 'freshfind',
+    title: { en: 'FreshFind' },
+    categoryLabel: { en: 'Web Application' },
+    filterCategories: ['web-apps', 'ai'],
+    status: { code: 'demo', en: 'Demo Project' },
+    shortDescription: {
+      en: 'A modern discovery web application demonstration combining multi-criteria market filtering, personalized product recommendations, bookmarking, and an integrated assistant chatbot.',
+    },
+    overview: {
+      en: 'FreshFind demonstrates Syntelium Technologies’ web application and conversational UI architecture—pairing structured discovery workflows with an embedded chatbot assistant and user dashboard.',
+    },
+    businessProblem: {
+      en: 'Users navigating large product or vendor marketplaces often struggle with cluttered filters and lack guided assistance to quickly pinpoint relevant options.',
+    },
+    proposedSolution: {
+      en: 'Engineered a demonstration web application unifying fast search and filtering, curated recommendations, bookmark persistence, and an interactive chatbot interface inside a clean dashboard.',
+    },
+    objectives: {
+      en: [
+        'Simplify market discovery with clean multi-filter controls',
+        'Guide user selection through recommendation logic and chat UI',
+        'Allow instant bookmarking of saved items in a personal dashboard',
+        'Demonstrate scalable SaaS/web application interface patterns',
+      ],
+    },
+    features: {
+      en: [
+        'Market discovery',
+        'Search and filtering',
+        'Product recommendations',
+        'Chatbot interface',
+        'Bookmarking functionality',
+        'User-friendly dashboard',
+      ],
+    },
+    techStack: ['React.js', 'JavaScript', 'Node.js', 'MongoDB', 'Tailwind CSS', 'AI Integrations'],
+    demoUrl: '',
+    screenshots: [
+      {
+        src: '/assets/projects/freshfind.webp',
+        caption: { en: 'FreshFind — Home Page & Market Discovery' },
+      },
+    ],
+  },
+  {
+    id: '03',
+    slug: 'horizon-leisure-group',
+    title: { en: 'Horizon Leisure Group' },
+    categoryLabel: { en: 'Web Development' },
+    filterCategories: ['websites'],
+    status: { code: 'live', en: 'Live' },
+    shortDescription: {
+      en: 'Premium recreational and leisure experiences built around quality, innovation, and professional service.',
+    },
+    overview: {
+      en: 'Horizon Leisure Group aims to create outstanding recreational and leisure experiences for people. It believes in delivering memorable experiences through quality, innovation, and professionalism.',
+    },
+    features: {
+      en: [
+        'Recreational experience focus',
+        'Quality & innovation first',
+        'Professional service standards',
+      ],
+    },
+    techStack: [],
+    demoUrl: 'https://www.horizonleisuregroup.com/',
+    screenshots: [
+      {
+        src: '/assets/projects/horizon-leisure-group.jpg',
+        caption: { en: 'Horizon Leisure Group — Website' },
+      },
+    ],
+  },
+  {
+    id: '04',
+    slug: 'talentbridge-job-portal',
+    title: { en: 'Job Portal System (TalentBridge)' },
+    categoryLabel: { en: 'Software Development' },
+    filterCategories: ['web-apps', 'software'],
+    status: { code: 'demo', en: 'Demo Project' },
+    shortDescription: {
+      en: 'A dual-sided MERN job marketplace where employers hire and candidates apply and track their applications.',
+    },
+    overview: {
+      en: 'A dual-sided job marketplace built with the MERN stack. Employers can post jobs, manage applicants, and shortlist candidates. Job seekers can create profiles, upload resumes, apply to jobs, and track application status. Includes advanced search with location, salary range, and skill filters. JWT-based auth with role separation for employer and candidate.',
+    },
+    features: {
+      en: [
+        'Employer & candidate roles',
+        'Advanced search filters',
+        'JWT authentication',
+      ],
+    },
+    techStack: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'JWT Authentication'],
+    demoUrl: 'https://job-portal-gamma-khaki.vercel.app/',
+    screenshots: [
+      {
+        src: '/assets/projects/talentbridge-job-portal.jpg',
+        caption: { en: 'Job Portal System (TalentBridge)' },
+      },
+    ],
+  },
+  {
+    id: '05',
+    slug: 'shopco',
+    title: { en: 'ShopCo' },
+    categoryLabel: { en: 'Web Development' },
+    filterCategories: ['ecommerce', 'websites'],
+    status: { code: 'demo', en: 'Demo Project' },
+    shortDescription: {
+      en: 'A responsive e-commerce frontend with a modern shopping experience and reusable UI components.',
+    },
+    overview: {
+      en: 'A responsive e-commerce frontend featuring a modern shopping experience and reusable UI components.',
+    },
+    features: {
+      en: [
+        'Responsive storefront',
+        'Reusable UI components',
+        'Modern shopping experience',
+      ],
+    },
+    techStack: [],
+    demoUrl: 'https://shopco-delta-five.vercel.app/',
+    screenshots: [
+      {
+        src: '/assets/projects/shopco.jpg',
+        caption: { en: 'ShopCo — E-Commerce Storefront' },
+      },
+    ],
+  },
+  {
+    id: '06',
+    slug: 'thrift-fashion-store',
+    title: { en: 'Thrift Fashion Store' },
+    categoryLabel: { en: 'Web Development' },
+    filterCategories: ['ecommerce', 'websites'],
+    status: { code: 'demo', en: 'Demo Project' },
+    shortDescription: {
+      en: 'A modern, responsive React e-commerce website delivering a seamless fashion shopping experience.',
+    },
+    overview: {
+      en: 'Thrift Fashion Store — A modern, responsive e-commerce website built with React, delivering a seamless and engaging fashion shopping experience.',
+    },
+    features: {
+      en: [
+        'React-powered storefront',
+        'Fully responsive layout',
+        'Seamless shopping flow',
+      ],
+    },
+    techStack: ['React.js'],
+    demoUrl: 'https://thrift-feshion-store.netlify.app/',
+    screenshots: [
+      {
+        src: '/assets/projects/thrift-fashion-store.jpg',
+        caption: { en: 'Thrift Fashion Store — E-Commerce Website' },
+      },
+    ],
+  },
+];

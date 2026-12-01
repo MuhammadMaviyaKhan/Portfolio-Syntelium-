@@ -1,0 +1,22 @@
+Syntelium Technologies — Local Assets Guide
+===========================================
+
+All assets below are stored locally and pre-cached by the Service Worker (public/sw.js)
+for offline exhibition presentation.
+
+1. Official Company Logo (from synteliumtechnologies.com):
+   - public/assets/brand/syntelium-logo.png
+   - public/favicon.png
+
+2. Project Screenshots (real screenshots only):
+   01 Mega Fun Factory — RFID POS Software ......... public/assets/projects/mega-fun-factory.png
+   02 FreshFind — Web Application .................. public/assets/projects/freshfind.webp
+   03 Horizon Leisure Group ........................ public/assets/projects/horizon-leisure-group.jpg
+   04 Job Portal System (TalentBridge) ............. public/assets/projects/talentbridge-job-portal.jpg
+   05 ShopCo ....................................... public/assets/projects/shopco.jpg
+   06 Thrift Fashion Store ......................... public/assets/projects/thrift-fashion-store.jpg
+
+   Projects 03–06 screenshots are the originals from the official website (public/projects/).
+
+3. Optional Company Profile PDF:
+   - public/assets/docs/Syntelium-Technologies-Company-Profile.pdf

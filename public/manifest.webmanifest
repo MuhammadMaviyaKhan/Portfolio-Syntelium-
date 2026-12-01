@@ -1,0 +1,16 @@
+{
+  "name": "Syntelium Technologies — Exhibition Portfolio",
+  "short_name": "Syntelium",
+  "description": "International Technology Exhibition Portfolio for Syntelium Technologies",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030c27",
+  "theme_color": "#030c27",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    }
+  ]
+}

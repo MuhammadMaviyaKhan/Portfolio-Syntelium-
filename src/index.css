@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+/* Official Syntelium Technologies typography (self-hosted for offline exhibition mode) */
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+  src: url('./assets/fonts/dmsans-latin.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('./assets/fonts/jetbrains-latin.woff2') format('woff2');
+}
+
+@theme {
+  --font-sans: 'DM Sans', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Consolas', monospace;
+  --color-white: #f9fafc;
+}
+
+/* Official Syntelium Technologies brand palette (synteliumtechnologies.com) */
+:root {
+  --bg-navy: #030c27;
+  --text-primary: #f9fafc;
+  --text-secondary: #94a3b8;
+  --accent-cyan: #5ce6ff;
+  --accent-blue: #4b8eff;
+  --blue-ink: #07142c;
+  --border-subtle: rgba(148, 163, 184, 0.13);
+  --border-cyan: rgba(92, 230, 255, 0.28);
+}
+
+@layer base {
+  html {
+    background-color: #030c27;
+    color: #f9fafc;
+    scroll-behavior: smooth;
+    font-family: 'DM Sans', 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #030c27;
+    color: #f9fafc;
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-heading {
+    font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  }
+
+  ::selection {
+    background-color: rgba(92, 230, 255, 0.25);
+    color: #ffffff;
+  }
+}
+
+/* Custom minimal scrollbar strictly matching #030c27 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #030c27;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(92, 230, 255, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(92, 230, 255, 0.55);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
