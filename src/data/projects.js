@@ -1,10 +1,10 @@
 /**
  * Editable Featured Projects Data
- * Exactly six projects are displayed in the portfolio and in presentation mode:
+ * Featured projects are displayed in the portfolio and in presentation mode:
  *   01 Mega Fun Factory and 02 FreshFind — screenshots supplied by Syntelium Technologies.
  *   03–06 — names, descriptions, features, screenshots and live links taken from the official
  *   website (https://synteliumtechnologies.com/projects) and its source code.
- * All screenshots are stored locally in /public/assets/projects/ for offline exhibition mode.
+ * Project media is stored locally in /public/assets/projects/ for offline exhibition mode.
  * Never invent unverified client metrics, technologies or fake screenshots.
  */
 
@@ -251,6 +251,38 @@ export const projectsData = [
       {
         src: '/assets/projects/thrift-fashion-store.jpg',
         caption: { en: 'Thrift Fashion Store — E-Commerce Website' },
+      },
+    ],
+  },
+  {
+    id: '07',
+    slug: 'genzo-arena',
+    title: { en: 'Genzo Arena' },
+    categoryLabel: { en: 'RFID POS Software' },
+    filterCategories: ['pos', 'software', 'web-apps'],
+    status: { code: 'private', en: 'Private Project' },
+    shortDescription: {
+      en: 'An offline-first arcade point-of-sale system for RFID card payments, wallet top-ups, and cashless ride activation.',
+    },
+    overview: {
+      en: 'Counter staff can register customers, issue RFID cards, top up wallets, and print receipts. Customers tap their cards at rides, and the system deducts the ride price from the wallet before starting the machine. Core operations run on the venue’s local network, with optional sync when internet access returns.',
+    },
+    features: {
+      en: [
+        'RFID card payments and ride activation',
+        'Customer registration and wallet top-ups',
+        'Duplicate-charge prevention',
+        'Offline operation with optional online sync',
+        'RFID card subscriptions and expiry reminders',
+        'Counter receipt printing',
+      ],
+    },
+    techStack: ['ASP.NET Core MVC', 'SQL Server', 'EF Core', 'SignalR', 'Bootstrap', 'ESP32'],
+    screenshots: [
+      {
+        src: '/assets/projects/genzo-arena-dashboard.png',
+        caption: { en: 'Genzo Arena POS dashboard overview' },
+        contain: true,
       },
     ],
   },

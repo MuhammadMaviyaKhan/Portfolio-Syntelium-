@@ -9,13 +9,14 @@ Built with **React 19**, **Vite**, **Tailwind CSS**, **Framer Motion**, **React 
 All local assets are served from `public/assets/` and pre-cached by the offline exhibition Service Worker (`public/sw.js`).
 
 1. **Official Company Logo** — `public/assets/brand/syntelium-logo.png` (the original wordmark from synteliumtechnologies.com) and `public/favicon.png`.
-2. **Project Screenshots (exactly six projects)**
+2. **Project Media**
    - 01 Mega Fun Factory — `public/assets/projects/mega-fun-factory.png`
    - 02 FreshFind — `public/assets/projects/freshfind.webp`
    - 03 Horizon Leisure Group — `public/assets/projects/horizon-leisure-group.jpg`
    - 04 Job Portal System (TalentBridge) — `public/assets/projects/talentbridge-job-portal.jpg`
    - 05 ShopCo — `public/assets/projects/shopco.jpg`
    - 06 Thrift Fashion Store — `public/assets/projects/thrift-fashion-store.jpg`
+   - 07 Genzo Arena — `public/assets/projects/genzo-arena-dashboard.png`
 3. **Company Profile PDF** — add the original file at `public/assets/docs/Syntelium-Technologies-Company-Profile.pdf` and rebuild. The **Download Company Profile** button is hidden until this file exists.
 
 ---
@@ -25,7 +26,7 @@ All local assets are served from `public/assets/` and pre-cached by the offline 
 Branding matches the official website: solid `#030c27` navy background, `#5ce6ff` cyan and `#4b8eff` blue accents, `#f9fafc` / `#94a3b8` text, **DM Sans** and **JetBrains Mono** (self-hosted in `src/assets/fonts/`). The portfolio is English-only.
 
 - `src/data/company.js` — Company info, target markets, WhatsApp fallback, verified social URLs.
-- `src/data/projects.js` — The six projects: descriptions, statuses, features, demo URLs, screenshots.
+- `src/data/projects.js` — Project descriptions, statuses, features, media, and demo URLs where available.
 - `src/data/technologies.js` — Verified engineering stack (37 technologies; icons in `src/components/TechLogo.jsx`).
 - `src/data/services.js` — Nine core service offerings (including AI Automation).
 - `src/data/process.js` — Seven-stage development lifecycle.
