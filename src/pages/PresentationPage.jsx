@@ -218,7 +218,8 @@ export function PresentationPage() {
                   <div>
                     <ProjectMediaFrame
                       src={p.screenshots[0]?.src}
-                      alt={pick(p.title)}
+                      alt={pick(p.screenshots[0]?.caption) || pick(p.title)}
+                      contain={p.screenshots[0]?.contain}
                       projectNumber={p.id}
                       projectTitle={pick(p.title)}
                       category={pick(p.categoryLabel)}
