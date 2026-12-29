@@ -10,13 +10,12 @@ All local assets are served from `public/assets/` and pre-cached by the offline 
 
 1. **Official Company Logo** — `public/assets/brand/syntelium-logo.png` (the original wordmark from synteliumtechnologies.com) and `public/favicon.png`.
 2. **Project Media**
-   - 01 Mega Fun Factory — `public/assets/projects/mega-fun-factory.png`
+   - 01 Genzo Arena — `public/assets/projects/genzo-arena-dashboard.png`
    - 02 FreshFind — `public/assets/projects/freshfind.webp`
    - 03 Horizon Leisure Group — `public/assets/projects/horizon-leisure-group.jpg`
    - 04 Job Portal System (TalentBridge) — `public/assets/projects/talentbridge-job-portal.jpg`
    - 05 ShopCo — `public/assets/projects/shopco.jpg`
    - 06 Thrift Fashion Store — `public/assets/projects/thrift-fashion-store.jpg`
-   - 07 Genzo Arena — `public/assets/projects/genzo-arena-dashboard.png`
 3. **Company Profile PDF** — add the original file at `public/assets/docs/Syntelium-Technologies-Company-Profile.pdf` and rebuild. The **Download Company Profile** button is hidden until this file exists.
 
 ---
@@ -77,5 +76,5 @@ npm run preview
 1. In Hostinger **hPanel → Domains → Subdomains**, create `portfolio.synteliumtechnologies.com` pointing to its document root (e.g., `public_html/portfolio`).
 2. Ensure SSL (HTTPS) is enabled on `portfolio.synteliumtechnologies.com` (required for Service Worker offline caching and Fullscreen API).
 3. Run `npm run build` locally.
-4. Upload the entire contents of `dist/` into the subdomain's root directory on Hostinger (including `dist/.htaccess`, which handles React Router SPA routes such as `/presentation` and `/projects/mega-fun-factory`).
+4. Upload the entire contents of `dist/` into the subdomain's root directory on Hostinger (including `dist/.htaccess`, which handles React Router SPA routes such as `/presentation` and `/projects/genzo-arena`).
 5. Open `https://portfolio.synteliumtechnologies.com` once while online before the exhibition so the Service Worker (`sw.js`) caches the app shell, bundled fonts (`DM Sans`, `JetBrains Mono`), and local screenshots for uninterrupted offline exhibition presentation.
